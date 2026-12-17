@@ -1,0 +1,111 @@
+/*.ag {
+    width: 0px;
+    height: 0px;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 60px solid rgb(30, 128, 0);
+    transition: border-bottom 0.5s ease;
+    animation: animacio_neve 2s infinite;
+}
+
+.torzs {
+    background-color: rgb(93, 14, 14);
+    width: 20px;
+    height: 25px;
+    margin: auto;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.karacsonyfa {
+    width: 120px;
+    position: relative;
+}
+.ag:hover {
+    border-bottom: 60px solid rgb(25, 80, 8);
+}
+ 
+@keyframes animacio_neve{
+    0%, 100% {
+        border-bottom: 60px solid rgb(30, 128, 0);
+    }
+    50% {
+        border-bottom: 60px solid rgb(25, 80, 8);
+    }
+    
+}*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: radial-gradient(ellipse at top, #285943 0%, #102b25 65% );
+}
+.fa {
+    margin: auto;
+    width: 20px;
+    height: 100px;
+    background-color: rgb(75, 25, 25);
+    position: relative;
+    transform: translateY(300%);
+}
+.ag1 {
+    width: 0px;
+    height: 0px;
+    border-left: 100px solid transparent;
+    border-right: 100px solid transparent;
+    border-bottom: 60px solid rgb(25, 85, 7);
+    position: relative;
+    right: 90px;
+    animation: fa_animacio 2s infinite;
+
+
+}
+.ag2 {
+    width: 0px;
+    height: 0px;
+    border-left: 80px solid transparent;
+    border-right: 80px solid transparent;
+    border-bottom: 60px solid rgb(35, 112, 12);
+    position: relative;
+    bottom: 90px;
+    right: 65px;
+    animation:  2s infinite;
+
+}
+
+.ag3 {
+    width: 0px;
+    height: 0px;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 60px solid rgb(52, 161, 18);
+    position: relative;
+    right: 45px;
+    bottom: 180px;
+    animation: ag3_animacio 2s infinite;
+
+}
+.title {
+    text-align: center;
+    font-size: 70px;
+    background-color: rgb(50, 50, 187);
+    color: bisque;
+    
+}
+
+@keyframes ag3_animacio  {
+    0%, 100% {  border-bottom: 60px solid rgb(25, 85, 7)   }
+
+    50% {  border-bottom: 60px solid rgb(55, 160, 24) }
+}
+
+@keyframes ag2_animacio {
+
+}
